@@ -14,7 +14,8 @@ Strategic tilt, tantalizing challenge-Gravity Groove is a puzzle game inspired b
 
 | Gravity Hill | Gravity Groove |
 | ------------ | -------------- |
-| ![Classic Gravity Hill Arcade Game](https://www.gumball.com/cdn/shop/products/gravity_hill_edit_352x352.png?v=1521496573) | ![Classic Gravity Hill Arcade Game](https://www.gumball.com/cdn/shop/products/gravity_hill_edit_352x352.png?v=1521496573) | 
+| ![Classic Gravity Hill Arcade Game](https://www.gumball.com/cdn/shop/products/gravity_hill_edit_352x352.png?v=1521496573) | ![image](https://github.com/zoedelap/PuzzleGame/assets/73131522/93ce5042-fe53-46ee-99ba-34b1d46f970d)
+ | 
 
 *concept: vision and x-statement
 
