@@ -1,18 +1,13 @@
 # Concept Document: Gravity Groove
-Zoe Delap
-
+Zoe Delap  
 October 16, 2023
 
 ## Game Overview
-Title: Gravity Groove
-
-Platform: Desktop, WebGL
-
-Genre: Puzzle
-
-Rating: E
-
-Target Market: Casual Gamers
+Title: Gravity Groove   
+Platform: Desktop, WebGL  
+Genre: Puzzle  
+Rating: E  
+Target Market: Casual Gamers  
 
 
 Gravity Groove is inspired by the classic arcade game **Gravity Hill**. 
