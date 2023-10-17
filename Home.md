@@ -48,10 +48,10 @@ Input Devices: Keyboard and Mouse
 
 ## Game Synopsis
 
-*Premise:*
+#### Premise
 Gravity Groove takes place in a captivating realm where physics behaves much like the real world. However, the landscapes in this realm are unique semicircular puzzles inspired by the classic arcade games of old. However, the environments are far from ordinary. Each level in Gravity Groove presents players with captivating semicircular challenges, offering a blend of retro aesthetics while leveraging a modern physics engine.
 
-*Player's Role:*
+#### Player's Role
 In Gravity Groove, you take on the role of an adventurous explorer. Your mission is to conquer the intriguing semicircular landscapes by skillfully using weighted cubes to guide a small ball to a glowing goal. As you progress through the game's levels, your role evolves from a curious adventurer to a master puzzle solver. Your focus shifts not only to reaching the goal but also to achieving maximum efficiency by using as few cubes as possible.
 
 Gravity Groove invites you to hone your problem-solving skills in a world where physics mirrors reality, offering an engaging blend of strategy and nostalgia.
