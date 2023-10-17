@@ -9,21 +9,33 @@ Genre: Puzzle
 Rating: E  
 Target Market: Casual Gamers  
 
+<img src="https://www.gumball.com/cdn/shop/products/gravity_hill_edit_352x352.png?v=1521496573" alt="arcade game Gravity Hill" align="right" width="30%"> 
 
-Strategic tilt, tantalizing challenge-**Gravity Groove** is a puzzle game inspired by the classic arcade game *Gravity Hill*. Shift the balance, roll to victory!
+### High Concept
 
-| Gravity Hill | Gravity Groove |
-| ------------ | -------------- |
-| ![Classic Gravity Hill Arcade Game](https://www.gumball.com/cdn/shop/products/gravity_hill_edit_352x352.png?v=1521496573) | ![image](https://github.com/zoedelap/PuzzleGame/assets/73131522/93ce5042-fe53-46ee-99ba-34b1d46f970d)
- | 
+#### Game Vision
+
+Gravity's Groove is a charming and nostalgic physics puzzle game that pays homage to the classic arcade title, Gravity Hill. In this captivating journey, players will navigate through four levels of escalating complexity. Every puzzle presents a semicircular structure adorned with an array of platforms, a gleaming goal, and a ball. To advance, players need to deftly use the weighted cubes to tilt the semicircular puzzle, harnessing gravity's force to guide the ball toward the goal. The challenge lies in ensuring that neither the ball nor the cubes make contact with the ground, creating an engaging and addictive gameplay experience.
+
+#### X-Statement
+
+> Strategic tilt, tantalizing challenge-**Gravity Groove** is a puzzle game inspired by the classic arcade game Gravity Hill. Shift the balance, roll to victory!
+
+<img src="https://github.com/zoedelap/PuzzleGame/assets/73131522/93ce5042-fe53-46ee-99ba-34b1d46f970d" alt="screenshot of unsolved Gravity Groove puzzle" height="300px"> 
+
+<img src="https://github.com/zoedelap/PuzzleGame/assets/73131522/d81654a0-dba2-41a5-9db6-790b2559c2b6" alt="screenshot of partially solved Gravity Groove puzzle" height="300px"> 
+
 
 ## Game Features
+### Unique Selling Point
+* Nostalgic environment with pixel art and 8-bit background music
+### Other Key Features
 * Unique selling point
 * other key features
 
 ## Platform Requirements
 ## Game Objectives
-
+* Complete a series of puzzles 
 ## Game Synopsis
 * story setting
 * player's role
