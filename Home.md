@@ -15,7 +15,7 @@ Target Market: Casual Gamers
 
 #### Game Vision
 
-Gravity's Groove is a charming and nostalgic physics puzzle game that pays homage to the classic arcade title, Gravity Hill. In this captivating journey, players will navigate through four levels of escalating complexity. Every puzzle presents a semicircular structure adorned with an array of platforms, a gleaming goal, and a ball. To advance, players need to deftly use the weighted cubes to tilt the semicircular puzzle, harnessing gravity's force to guide the ball toward the goal. The challenge lies in ensuring that neither the ball nor the cubes make contact with the ground, creating an engaging and addictive gameplay experience.
+Gravity's Groove is a charming and nostalgic physics puzzle game that pays homage to the classic arcade title, Gravity Hill. In this captivating journey, players will navigate through four levels of escalating complexity. Every puzzle presents a semicircular structure adorned with an array of platforms, a gleaming goal, and a ball. To advance, players need to deftly use weighted cubes to tilt the semicircular puzzle, harnessing gravity's force to guide the ball toward the goal. The challenge lies in ensuring that neither the ball nor the cubes make contact with the ground, creating an engaging and addictive gameplay experience. Skilled players can optimize their approach to minimize the number of weighted cubes used, adding a unique strategic dimension to the gameplay.
 
 #### X-Statement
 
@@ -28,14 +28,24 @@ Gravity's Groove is a charming and nostalgic physics puzzle game that pays homag
 
 ## Game Features
 ### Unique Selling Point
-* Nostalgic environment with pixel art and 8-bit background music
+* Nostalgic, arcade charm in a modern physics puzzle format
+* Players can see the number of cubes that they used for each puzzle, challenging them to strategize and solve the puzzles with fewer weighted cubes.
 ### Other Key Features
-* Unique selling point
-* other key features
+* Gradually escalating difficulty of puzzles
+* Intuitive controls
+* Ability to reset and pause levels easily
 
 ## Platform Requirements
+Web Browser: A modern and up-to-date web browser (e.g., Google Chrome, Mozilla Firefox, Microsoft Edge, Safari)  
+Internet Connection: Required to play in browser via itch.io  
+Input Devices: Keyboard and Mouse
 ## Game Objectives
-* Complete a series of puzzles 
+* Solve each level's puzzle by skillfully using weighted cubes to guide the ball to the glowing goal.
+* Successfully complete each level to unlock the next, progressively challenging yourself with more complex puzzles.
+* Minimize the number of weighted cubes used in solving each puzzle. The fewer cubes you employ, the more you'll demonstrate your mastery of the game.
+* Compete against your own records to achieve the lowest number of weighted cubes used in each puzzle. 
+* Immerse yourself in the game's nostalgic charm, reliving the excitement of classic arcade gaming with a modern twist.
+
 ## Game Synopsis
 * story setting
 * player's role
